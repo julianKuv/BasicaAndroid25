@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.kuvuni.funciones"
+    namespace = "com.kuvuni.basica"
     compileSdk {
         version = release(36)
     }

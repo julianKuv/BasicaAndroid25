@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Funciones"
+rootProject.name = "Basica"
 include(":app")

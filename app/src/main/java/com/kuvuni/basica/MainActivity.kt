@@ -1,4 +1,4 @@
-package com.kuvuni.funciones
+package com.kuvuni.basica
 
 import android.os.Bundle
 import android.widget.Button
@@ -6,8 +6,6 @@ import android.widget.EditText
 import android.widget.TextView
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
 
 /**
  * La actividad principal de la aplicación.
@@ -37,31 +35,11 @@ class MainActivity : AppCompatActivity() {
          }*/
 
         val textLabel = findViewById<TextView>(R.id.textLabel)
-        textLabel.text = "FUNCIONES"
         val inputText = findViewById<EditText>(R.id.editText)
         val miBoton = findViewById<Button>(R.id.button)
         val resultado = findViewById<TextView>(R.id.textResultado)
         miBoton.setOnClickListener {
-            resultado.text = calcularSuma(5.0, 5.0).toString() ?: "Error"
-            resultado.text = retornarTexto()
-            resultado.text = retornarAleatorio(inputText.text.toString().toInt())
-            main()
+
         }
-  }
-
-    fun calcularSuma(numero: Double, numero2: Double): Double {
-        return 5.0
-    }
-
-    fun retornarAleatorio(cantidad : Int): String {
-        val list = List(cantidad){(1..1000).random()}
-        return list.joinToString("\n")
-
-
     }
 }
-
-fun retornarTexto(): String {
-    return "El patito está aprendiendo Kotlin"
-}
-

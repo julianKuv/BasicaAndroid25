@@ -1,4 +1,4 @@
-package com.kuvuni.funciones
+package com.kuvuni.basica
 
 import org.junit.Test
 
